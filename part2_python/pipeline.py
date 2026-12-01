@@ -5,7 +5,7 @@ Stages:
     1. Load the raw CSV
     2. Validate the schema
     3. Clean the data (each step logged separately)
-    4. Save the cleaned, one-row-per-hour data
+    4. Engineer features        (feature_engineering.py)
 
 Usage:
     python pipeline.py                 # normal run (INFO and above)
@@ -21,6 +21,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+import feature_engineering
+
 # Module logger - never the root logger
 logger = logging.getLogger(__name__)
 
@@ -28,6 +30,7 @@ BASE_DIR = Path(__file__).resolve().parent
 DEFAULT_INPUT = BASE_DIR.parent / "part1_data_analytics" / "sql" / "Metro_Interstate_Traffic_Volume.csv"
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
 CLEAN_FILE = PROCESSED_DIR / "traffic_clean.csv"
+FEATURES_FILE = PROCESSED_DIR / "traffic_features.csv"
 LOG_FILE = BASE_DIR / "pipeline.log"
 
 EXPECTED_COLUMNS = [
@@ -247,6 +250,10 @@ def main() -> int:
         PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
         cleaned.to_csv(CLEAN_FILE, index=False)
         logger.info("Saved cleaned data: %s", CLEAN_FILE)
+
+        features = feature_engineering.engineer_features(cleaned)
+        features.to_csv(FEATURES_FILE, index=False)
+        logger.info("Saved feature data: %s", FEATURES_FILE)
     except Exception:
         logger.error("Pipeline failed and stopped", exc_info=True)
         return 1
