@@ -16,6 +16,7 @@ part2_python/
 ├── data/processed/           traffic_clean.csv and traffic_features.csv (generated)
 ├── pipeline.log              Sample pipeline log (generated with --debug)
 ├── requirements.txt
+├── part2_report.pdf          Methodology and findings report
 └── README.md
 ```
 
