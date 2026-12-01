@@ -6,6 +6,7 @@ Stages:
     2. Validate the schema
     3. Clean the data (each step logged separately)
     4. Engineer features        (feature_engineering.py)
+    5. Save figures             (visualizations.py)
 
 Usage:
     python pipeline.py                 # normal run (INFO and above)
@@ -22,6 +23,7 @@ import numpy as np
 import pandas as pd
 
 import feature_engineering
+import visualizations
 
 # Module logger - never the root logger
 logger = logging.getLogger(__name__)
@@ -70,6 +72,9 @@ def configure_logging(debug: bool) -> None:
     root.setLevel(level)
     root.addHandler(console)
     root.addHandler(file_handler)
+    # Keep third-party libraries quiet
+    logging.getLogger("matplotlib").setLevel(logging.WARNING)
+    logging.getLogger("PIL").setLevel(logging.WARNING)
 
 
 # ---------------------------------------------------------------- load
@@ -254,6 +259,8 @@ def main() -> int:
         features = feature_engineering.engineer_features(cleaned)
         features.to_csv(FEATURES_FILE, index=False)
         logger.info("Saved feature data: %s", FEATURES_FILE)
+
+        visualizations.create_all(features, BASE_DIR / "figures")
     except Exception:
         logger.error("Pipeline failed and stopped", exc_info=True)
         return 1
