@@ -1,0 +1,21 @@
+2026-12-01 23:28:31 | INFO     | __main__ | Command invoked: query with arguments {'datetime': '2017-06-15 08:00'}
+2026-12-01 23:28:31 | INFO     | __main__ | Loaded processed data: 40575 rows
+2026-12-01 23:28:31 | INFO     | __main__ | Command 'query' completed
+2026-12-01 23:29:02 | INFO     | __main__ | Command invoked: peak with arguments {'day_type': 'weekday', 'top': 3}
+2026-12-01 23:29:02 | INFO     | __main__ | Loaded processed data: 40575 rows
+2026-12-01 23:29:02 | INFO     | __main__ | Command 'peak' completed
+2026-12-01 23:29:22 | INFO     | __main__ | Command invoked: compare with arguments {}
+2026-12-01 23:29:23 | INFO     | __main__ | Loaded processed data: 40575 rows
+2026-12-01 23:29:23 | INFO     | __main__ | Command 'compare' completed
+2026-12-01 23:29:32 | INFO     | __main__ | Command invoked: recommend with arguments {'day_type': 'weekday', 'weather': None, 'earliest': 7, 'latest': 17}
+2026-12-01 23:29:32 | INFO     | __main__ | Loaded processed data: 40575 rows
+2026-12-01 23:29:32 | INFO     | __main__ | Command 'recommend' completed
+2026-12-01 23:29:40 | INFO     | __main__ | Command invoked: recommend with arguments {'day_type': 'weekday', 'weather': 'Snow', 'earliest': 7, 'latest': 17}
+2026-12-01 23:29:40 | INFO     | __main__ | Loaded processed data: 40575 rows
+2026-12-01 23:29:40 | INFO     | __main__ | Command 'recommend' completed
+2026-12-01 23:29:54 | INFO     | __main__ | Command invoked: query with arguments {'datetime': '15/06/2017'}
+2026-12-01 23:29:54 | INFO     | __main__ | Loaded processed data: 40575 rows
+2026-12-01 23:29:54 | ERROR    | __main__ | Command 'query' failed: Invalid date/time '15/06/2017'. Use the format YYYY-MM-DD HH:MM, e.g. 2017-06-15 08:00
+2026-12-01 23:30:02 | INFO     | __main__ | Command invoked: recommend with arguments {'day_type': 'weekday', 'weather': 'Hail', 'earliest': 7, 'latest': 17}
+2026-12-01 23:30:02 | INFO     | __main__ | Loaded processed data: 40575 rows
+2026-12-01 23:30:02 | ERROR    | __main__ | Command 'recommend' failed: Unknown weather 'Hail'. Options: Clear, Clouds, Drizzle, Fog, Haze, Mist, Rain, Smoke, Snow, Squall, Thunderstorm

@@ -179,3 +179,8 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+/Metro_Interstate_Traffic_Volume.csv
+
+# Capstone: keep the sample logs for graders
+!part2_python/pipeline.log
+!part2_python/cli_app/app.log

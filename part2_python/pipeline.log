@@ -1,0 +1,39 @@
+2026-12-01 23:37:15 | INFO     | __main__ | Pipeline started
+2026-12-01 23:37:16 | INFO     | __main__ | Loaded raw file Metro_Interstate_Traffic_Volume.csv: 48204 rows, 9 columns
+2026-12-01 23:37:16 | INFO     | __main__ | Schema validated: all 9 expected columns present
+2026-12-01 23:37:16 | INFO     | __main__ | Checked weather_main: no inconsistent values
+2026-12-01 23:37:16 | WARNING  | __main__ | Standardised 1730 values in weather_description (whitespace/case)
+2026-12-01 23:37:16 | INFO     | __main__ | Validated weather_main: all values in the 11 known categories
+2026-12-01 23:37:16 | INFO     | __main__ | Parsed date_time: all 48204 values valid
+2026-12-01 23:37:16 | INFO     | __main__ | Date range: 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-12-01 23:37:16 | WARNING  | __main__ | Dropped 17 fully duplicated rows
+2026-12-01 23:37:16 | WARNING  | __main__ | Collapsed 48187 rows to 40575 hourly rows (7612 repeated-hour rows merged, most severe weather kept)
+2026-12-01 23:37:16 | WARNING  | __main__ | Extended holiday flag to full dates: 53 flagged hours before, 1203 after (53 holiday dates)
+2026-12-01 23:37:16 | DEBUG    | __main__ | temp month 1 median used for imputation: 265.48
+2026-12-01 23:37:16 | DEBUG    | __main__ | temp month 2 median used for imputation: 265.89
+2026-12-01 23:37:16 | WARNING  | __main__ | Imputed 10 temp values (below 200 Kelvin, physically impossible) with the monthly median
+2026-12-01 23:37:16 | DEBUG    | __main__ | rain_1h month 7 median used for imputation: 0.00
+2026-12-01 23:37:16 | WARNING  | __main__ | Imputed 1 rain_1h values (above 100 mm in one hour, physically implausible) with the monthly median
+2026-12-01 23:37:16 | DEBUG    | __main__ | traffic_volume at 2016-07-23 18:00:00 imputed with month-hour median 4279
+2026-12-01 23:37:16 | DEBUG    | __main__ | traffic_volume at 2016-07-23 23:00:00 imputed with month-hour median 1388
+2026-12-01 23:37:16 | WARNING  | __main__ | Imputed 2 zero traffic_volume readings (sensor dropout) with the month-hour median
+2026-12-01 23:37:16 | INFO     | __main__ | Cleaning complete: 40575 rows, 9 columns
+2026-12-01 23:37:16 | INFO     | __main__ | Saved cleaned data: C:\Capstone\smart-city-traffic-capstone\part2_python\data\processed\traffic_clean.csv
+2026-12-01 23:37:16 | INFO     | feature_engineering | Feature engineering input shape: 40575 rows, 9 columns
+2026-12-01 23:37:16 | INFO     | feature_engineering | Added time features: hour, day_of_week, month, year, is_weekend, is_holiday, cyclical hour and weekday
+2026-12-01 23:37:16 | INFO     | feature_engineering | Added weather features: 3 indicators and 11 one-hot weather columns
+2026-12-01 23:37:16 | DEBUG    | feature_engineering | temp_c standardisation: mean 8.231, standard deviation 13.095
+2026-12-01 23:37:16 | DEBUG    | feature_engineering | clouds_all standardisation: mean 44.214, standard deviation 38.687
+2026-12-01 23:37:16 | DEBUG    | feature_engineering | rain_1h standardisation: mean 0.076, standard deviation 0.770
+2026-12-01 23:37:16 | INFO     | feature_engineering | Added standardised features: temp_c_scaled, clouds_all_scaled, rain_1h_scaled
+2026-12-01 23:37:16 | DEBUG    | feature_engineering | Congestion quartile thresholds: q1 1249.0, q2 3428.0, q3 4952.0
+2026-12-01 23:37:16 | DEBUG    | feature_engineering | Congestion category counts: {'Low': 10146, 'High': 10145, 'Severe': 10142, 'Medium': 10142}
+2026-12-01 23:37:16 | INFO     | feature_engineering | Added congestion_category from traffic_volume quartiles
+2026-12-01 23:37:16 | INFO     | feature_engineering | Feature engineering output shape: 40575 rows, 38 columns
+2026-12-01 23:37:16 | INFO     | __main__ | Saved feature data: C:\Capstone\smart-city-traffic-capstone\part2_python\data\processed\traffic_features.csv
+2026-12-01 23:37:17 | INFO     | visualizations | Saved figure: C:\Capstone\smart-city-traffic-capstone\part2_python\figures\01_traffic_by_hour_weekday_weekend.png
+2026-12-01 23:37:17 | INFO     | visualizations | Saved figure: C:\Capstone\smart-city-traffic-capstone\part2_python\figures\02_traffic_by_weather.png
+2026-12-01 23:37:17 | INFO     | visualizations | Saved figure: C:\Capstone\smart-city-traffic-capstone\part2_python\figures\03_temperature_vs_traffic.png
+2026-12-01 23:37:17 | INFO     | visualizations | Saved figure: C:\Capstone\smart-city-traffic-capstone\part2_python\figures\04_traffic_distribution.png
+2026-12-01 23:37:17 | INFO     | visualizations | All figures saved to C:\Capstone\smart-city-traffic-capstone\part2_python\figures
+2026-12-01 23:37:17 | INFO     | __main__ | Pipeline finished successfully
