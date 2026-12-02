@@ -184,3 +184,4 @@ cython_debug/
 # Capstone: keep the sample logs for graders
 !part2_python/pipeline.log
 !part2_python/cli_app/app.log
+!part3_machine_learning/logs/*.log
