@@ -48,20 +48,21 @@ NUMERIC_FEATURES = ["temp_c", "clouds_all", "rain_1h", "snow_1h"]   # scaled ins
 FEATURES = TIME_FEATURES + WEATHER_FEATURES + NUMERIC_FEATURES
 
 
-def configure_logging(script_name: str, debug: bool = False) -> None:
-    """Call once, from the script being run: console plus logs/<script_name>.log."""
+def configure_logging(script_name: str, debug: bool = False, console: bool = True, append: bool = False) -> None:
+    """Call once, from the script being run: logs/<script_name>.log, plus the console unless console=False."""
     LOGS_DIR.mkdir(parents=True, exist_ok=True)
     formatter = logging.Formatter(
         "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s", datefmt="%Y-%m-%d %H:%M:%S"
     )
-    console = logging.StreamHandler(sys.stdout)
-    console.setFormatter(formatter)
-    file_handler = logging.FileHandler(LOGS_DIR / f"{script_name}.log", mode="w", encoding="utf-8")
+    console_handler = logging.StreamHandler(sys.stdout)
+    console_handler.setFormatter(formatter)
+    file_handler = logging.FileHandler(LOGS_DIR / f"{script_name}.log", mode="a" if append else "w", encoding="utf-8")
     file_handler.setFormatter(formatter)
     root = logging.getLogger()
     root.handlers.clear()
     root.setLevel(logging.DEBUG if debug else logging.INFO)
-    root.addHandler(console)
+    if console:
+        root.addHandler(console_handler)
     root.addHandler(file_handler)
     logging.getLogger("mlflow").setLevel(logging.ERROR)
     for noisy in ["matplotlib", "PIL", "alembic", "urllib3", "git", "tensorflow",

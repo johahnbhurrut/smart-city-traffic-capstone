@@ -1,0 +1,41 @@
+2026-12-02 21:40:28 | INFO     | __main__ | Recommender invoked with {'day_type': 'weekday', 'weather': None, 'earliest': 7, 'latest': 17, 'scenarios': True}
+2026-12-02 21:40:28 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:40:28 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:40:33 | INFO     | __main__ | Loaded champion model from MLflow: models:/regression_gradient_boosting@champion
+2026-12-02 21:40:34 | INFO     | __main__ | Recommendation for weekday journey, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:34 | INFO     | __main__ | Recommendation for weekday journey in rain, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:35 | INFO     | __main__ | Recommendation for weekday journey in snow, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:35 | WARNING  | __main__ | Fog on weekdays has fewer than 30 recorded hours at 9 of the 11 hours requested; history uses all weather, the model forecast still uses Fog
+2026-12-02 21:40:35 | INFO     | __main__ | Recommendation for weekday journey in fog, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:35 | INFO     | __main__ | Recommendation for weekend journey, 07:00-17:00: best 07:00, avoid 13:00 (sources agree: True)
+2026-12-02 21:40:35 | INFO     | __main__ | Recommendation for weekend journey in rain, 07:00-17:00: best 07:00, avoid 14:00 (sources agree: True)
+2026-12-02 21:40:35 | WARNING  | __main__ | Snow on weekends has fewer than 30 recorded hours at 6 of the 11 hours requested; history uses all weather, the model forecast still uses Snow
+2026-12-02 21:40:35 | INFO     | __main__ | Recommendation for weekend journey in snow, 07:00-17:00: best 07:00, avoid 13:00 (sources agree: True)
+2026-12-02 21:40:35 | INFO     | __main__ | Saved 7 scenario recommendations: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\results\recommendation_scenarios.csv
+2026-12-02 21:40:35 | INFO     | __main__ | Recommender finished
+2026-12-02 21:40:46 | INFO     | __main__ | Recommender invoked with {'day_type': 'weekday', 'weather': None, 'earliest': 7, 'latest': 17, 'scenarios': True}
+2026-12-02 21:40:46 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:40:46 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:40:49 | INFO     | __main__ | Loaded champion model from MLflow: models:/regression_gradient_boosting@champion
+2026-12-02 21:40:51 | INFO     | __main__ | Recommendation for weekday journey, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:51 | INFO     | __main__ | Recommendation for weekday journey in rain, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:51 | INFO     | __main__ | Recommendation for weekday journey in snow, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:51 | WARNING  | __main__ | Fog on weekdays has fewer than 30 recorded hours at 9 of the 11 hours requested; history uses all weather, the model forecast still uses Fog
+2026-12-02 21:40:51 | INFO     | __main__ | Recommendation for weekday journey in fog, 07:00-17:00: best 10:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:40:51 | INFO     | __main__ | Recommendation for weekend journey, 07:00-17:00: best 07:00, avoid 13:00 (sources agree: True)
+2026-12-02 21:40:51 | INFO     | __main__ | Recommendation for weekend journey in rain, 07:00-17:00: best 07:00, avoid 14:00 (sources agree: True)
+2026-12-02 21:40:51 | WARNING  | __main__ | Snow on weekends has fewer than 30 recorded hours at 6 of the 11 hours requested; history uses all weather, the model forecast still uses Snow
+2026-12-02 21:40:51 | INFO     | __main__ | Recommendation for weekend journey in snow, 07:00-17:00: best 07:00, avoid 13:00 (sources agree: True)
+2026-12-02 21:40:51 | INFO     | __main__ | Saved 7 scenario recommendations: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\results\recommendation_scenarios.csv
+2026-12-02 21:40:51 | INFO     | __main__ | Recommender finished
+2026-12-02 21:41:05 | INFO     | __main__ | Recommender invoked with {'day_type': 'weekday', 'weather': 'Hail', 'earliest': 7, 'latest': 17, 'scenarios': False}
+2026-12-02 21:41:05 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:41:05 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:41:08 | INFO     | __main__ | Loaded champion model from MLflow: models:/regression_gradient_boosting@champion
+2026-12-02 21:41:08 | ERROR    | __main__ | Invalid request: unknown weather 'Hail'. Options: Clear, Clouds, Drizzle, Fog, Haze, Mist, Rain, Smoke, Snow, Squall, Thunderstorm
+2026-12-02 21:42:49 | INFO     | __main__ | Recommender invoked with {'day_type': 'weekday', 'weather': 'Rain', 'earliest': 6, 'latest': 20, 'scenarios': False}
+2026-12-02 21:42:49 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:42:49 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:42:52 | INFO     | __main__ | Loaded champion model from MLflow: models:/regression_gradient_boosting@champion
+2026-12-02 21:42:54 | INFO     | __main__ | Recommendation for weekday journey in rain, 06:00-20:00: best 20:00, avoid 16:00 (sources agree: True)
+2026-12-02 21:42:54 | INFO     | __main__ | Recommender finished
