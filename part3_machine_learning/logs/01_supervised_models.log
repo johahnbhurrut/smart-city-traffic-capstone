@@ -1,0 +1,16 @@
+2026-12-02 20:54:44 | INFO     | __main__ | Task 1 supervised models started
+2026-12-02 20:54:49 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 20:54:49 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 20:54:49 | INFO     | common | Chronological split: train 34042 hours (2012-10-02 to 2017-12-31), test 6533 hours (2018-01-01 to 2018-09-30)
+2026-12-02 20:54:49 | INFO     | __main__ | Classification target high_risk: train 7.5% positive, test 9.1% positive
+2026-12-02 20:54:49 | INFO     | __main__ | Classification logistic_regression: accuracy 0.957, precision 0.680, recall 0.992, f1 0.807, roc_auc 0.994
+2026-12-02 20:55:03 | INFO     | __main__ | Logged classification logistic_regression to MLflow
+2026-12-02 20:55:08 | INFO     | __main__ | Classification gradient_boosting: accuracy 0.985, precision 0.861, recall 0.992, f1 0.922, roc_auc 0.998
+2026-12-02 20:55:15 | INFO     | __main__ | Logged classification gradient_boosting to MLflow
+2026-12-02 20:55:15 | INFO     | __main__ | Reference: always predicting 'not high risk' would score accuracy 0.909
+2026-12-02 20:55:15 | INFO     | __main__ | Regression linear_regression: MAE 805.0, RMSE 1016.8, R2 0.735
+2026-12-02 20:55:22 | INFO     | __main__ | Logged regression linear_regression to MLflow
+2026-12-02 20:55:23 | INFO     | __main__ | Regression gradient_boosting: MAE 216.9, RMSE 361.6, R2 0.966
+2026-12-02 20:55:30 | INFO     | __main__ | Logged regression gradient_boosting to MLflow
+2026-12-02 20:55:30 | INFO     | __main__ | Saved metrics table: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\results\supervised_metrics.csv
+2026-12-02 20:55:30 | INFO     | __main__ | Task 1 supervised models finished

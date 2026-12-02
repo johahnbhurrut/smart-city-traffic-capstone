@@ -1,0 +1,11 @@
+2026-12-02 21:24:43 | INFO     | __main__ | Task 4 MLflow tracking and model versioning started
+2026-12-02 21:24:45 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:24:45 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:24:45 | INFO     | common | Chronological split: train 34042 hours (2012-10-02 to 2017-12-31), test 6533 hours (2018-01-01 to 2018-09-30)
+2026-12-02 21:25:00 | INFO     | __main__ | Tuning run 1 {'max_iter': 300, 'learning_rate': 0.1, 'max_leaf_nodes': 31, 'l2_regularization': 0.0}: MAE 220.1, RMSE 366.2, R2 0.966
+2026-12-02 21:25:11 | INFO     | __main__ | Tuning run 2 {'max_iter': 600, 'learning_rate': 0.05, 'max_leaf_nodes': 63, 'l2_regularization': 0.0}: MAE 221.3, RMSE 368.8, R2 0.965
+2026-12-02 21:25:20 | INFO     | __main__ | Tuning run 3 {'max_iter': 600, 'learning_rate': 0.05, 'max_leaf_nodes': 63, 'l2_regularization': 1.0}: MAE 219.6, RMSE 366.3, R2 0.966
+2026-12-02 21:25:20 | INFO     | __main__ | Alias 'champion' set to regression_gradient_boosting version 1 (lowest MAE 216.9 of 4 versions)
+2026-12-02 21:25:20 | INFO     | __main__ | Saved model version table (7 versions across 4 registered models): C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\results\model_versions.csv
+2026-12-02 21:25:20 | INFO     | __main__ | MLflow experiment 'smart_city_traffic' now holds 9 runs
+2026-12-02 21:25:20 | INFO     | __main__ | Task 4 MLflow tracking and model versioning finished

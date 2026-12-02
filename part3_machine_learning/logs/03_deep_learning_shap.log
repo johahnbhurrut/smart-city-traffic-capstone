@@ -1,0 +1,21 @@
+2026-12-02 21:18:50 | INFO     | __main__ | Task 3 deep learning and explainability started
+2026-12-02 21:18:52 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:18:52 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:18:52 | INFO     | __main__ | Record has 2588 breaks in hourly continuity; windows never cross a break
+2026-12-02 21:18:52 | INFO     | __main__ | Built 28871 sequences of 24 hours x 8 features
+2026-12-02 21:18:52 | INFO     | __main__ | Sequences: 22624 train, 6247 test (2018)
+2026-12-02 21:18:52 | WARNING  | tensorflow | TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-12-02 21:19:12 | INFO     | __main__ | LSTM trained for 15 epochs (maximum 15, early stopping on validation loss; best 0.0227)
+2026-12-02 21:19:13 | INFO     | __main__ | LSTM on 2018: MAE 169.8, RMSE 250.0, R2 0.984
+2026-12-02 21:19:13 | INFO     | __main__ | Reference, 'same as previous hour': MAE 588.4, RMSE 814.4, R2 0.830
+2026-12-02 21:19:13 | INFO     | __main__ | Saved LSTM model: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\models\lstm_traffic.keras
+2026-12-02 21:19:13 | INFO     | __main__ | Saved LSTM figure: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\figures\lstm_predictions.png
+2026-12-02 21:19:16 | INFO     | __main__ | Surrogate gradient boosting (same next-hour problem): MAE 143.9, RMSE 221.6, R2 0.987
+2026-12-02 21:19:17 | INFO     | __main__ | SHAP: traffic_lag_1h shifts predictions by 1324 vehicles on average
+2026-12-02 21:19:17 | INFO     | __main__ | SHAP: hour_cos shifts predictions by 476 vehicles on average
+2026-12-02 21:19:17 | INFO     | __main__ | SHAP: hour shifts predictions by 136 vehicles on average
+2026-12-02 21:19:17 | INFO     | __main__ | SHAP: traffic_lag_24h shifts predictions by 92 vehicles on average
+2026-12-02 21:19:17 | INFO     | __main__ | SHAP: traffic_lag_2h shifts predictions by 65 vehicles on average
+2026-12-02 21:19:18 | INFO     | __main__ | Saved SHAP figure: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\figures\shap_beeswarm.png
+2026-12-02 21:19:18 | INFO     | __main__ | Logged deep learning results to MLflow
+2026-12-02 21:19:18 | INFO     | __main__ | Task 3 deep learning and explainability finished

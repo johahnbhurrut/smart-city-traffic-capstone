@@ -1,0 +1,49 @@
+artifact_path: file:///C:/Capstone/smart-city-traffic-capstone/part3_machine_learning/mlflow/artifacts/models/m-3d444139fa9a44f6881c2c9a5169b906/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.17.1
+model_id: m-3d444139fa9a44f6881c2c9a5169b906
+model_size_bytes: 2835
+model_uuid: m-3d444139fa9a44f6881c2c9a5169b906
+prompts: null
+run_id: 71e99238d60a4c0895189f49b7fa33b2
+signature:
+  inputs: '[{"type": "double", "name": "hour", "required": true}, {"type": "double",
+    "name": "day_of_week", "required": true}, {"type": "double", "name": "month",
+    "required": true}, {"type": "double", "name": "is_weekend", "required": true},
+    {"type": "double", "name": "is_holiday", "required": true}, {"type": "double",
+    "name": "hour_sin", "required": true}, {"type": "double", "name": "hour_cos",
+    "required": true}, {"type": "double", "name": "dow_sin", "required": true}, {"type":
+    "double", "name": "dow_cos", "required": true}, {"type": "double", "name": "weather_Clear",
+    "required": true}, {"type": "double", "name": "weather_Clouds", "required": true},
+    {"type": "double", "name": "weather_Drizzle", "required": true}, {"type": "double",
+    "name": "weather_Fog", "required": true}, {"type": "double", "name": "weather_Haze",
+    "required": true}, {"type": "double", "name": "weather_Mist", "required": true},
+    {"type": "double", "name": "weather_Rain", "required": true}, {"type": "double",
+    "name": "weather_Smoke", "required": true}, {"type": "double", "name": "weather_Snow",
+    "required": true}, {"type": "double", "name": "weather_Squall", "required": true},
+    {"type": "double", "name": "weather_Thunderstorm", "required": true}, {"type":
+    "double", "name": "is_severe_weather", "required": true}, {"type": "double", "name":
+    "is_low_visibility", "required": true}, {"type": "double", "name": "is_precipitation",
+    "required": true}, {"type": "double", "name": "temp_c", "required": true}, {"type":
+    "double", "name": "clouds_all", "required": true}, {"type": "double", "name":
+    "rain_1h", "required": true}, {"type": "double", "name": "snow_1h", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-02 12:54:51.385755'

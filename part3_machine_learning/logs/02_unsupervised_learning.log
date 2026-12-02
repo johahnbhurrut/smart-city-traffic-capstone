@@ -1,0 +1,22 @@
+2026-12-02 21:09:20 | INFO     | __main__ | Task 2 unsupervised learning started
+2026-12-02 21:09:22 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:09:22 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:09:22 | INFO     | __main__ | Clustering on ['hour_sin', 'hour_cos', 'weather_level', 'traffic_volume'] (standardised)
+2026-12-02 21:09:34 | INFO     | __main__ | Highest silhouette 0.421 at k=7; chosen k=6 (silhouette 0.411)
+2026-12-02 21:09:34 | INFO     | __main__ | Cluster 1 'Afternoon peak, fair weather': 7837 hours, hours 13-18, average 5125 vehicles, 0% rain or severe
+2026-12-02 21:09:34 | INFO     | __main__ | Cluster 4 'Wet or severe weather, daytime': 4469 hours, hours 7-17, average 4855 vehicles, 100% rain or severe
+2026-12-02 21:09:34 | INFO     | __main__ | Cluster 5 'Morning and midday, fair weather': 8359 hours, hours 6-12, average 4809 vehicles, 0% rain or severe
+2026-12-02 21:09:34 | INFO     | __main__ | Cluster 3 'Evening, fair weather': 6906 hours, hours 19-23, average 2550 vehicles, 0% rain or severe
+2026-12-02 21:09:34 | INFO     | __main__ | Cluster 0 'Wet or severe weather, night and off-peak': 4211 hours, hours 1-22, average 1483 vehicles, 100% rain or severe
+2026-12-02 21:09:34 | INFO     | __main__ | Cluster 2 'Night, fair weather': 8793 hours, hours 0-5, average 866 vehicles, 0% rain or severe
+2026-12-02 21:09:35 | INFO     | __main__ | Saved k-means figures to C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\figures
+2026-12-02 21:09:35 | INFO     | __main__ | Built 40575 transactions with 16 items
+2026-12-02 21:09:35 | INFO     | __main__ | Apriori found 258 frequent itemsets and 450 rules (support >= 0.005, confidence >= 0.3)
+2026-12-02 21:09:35 | INFO     | __main__ | Kept 95 rules that predict a congestion level
+2026-12-02 21:09:35 | INFO     | __main__ | Rule 1 (lift 3.80): When the day is a weekend, the time is night (0-5) and the weather is severe, congestion is Low in 95% of those hours, 3.8 times more likely than across all hours.
+2026-12-02 21:09:35 | INFO     | __main__ | Rule 2 (lift 3.66): When the day is a weekend, the time is afternoon peak (15-18) and the weather is rain, congestion is High in 92% of those hours, 3.7 times more likely than across all hours.
+2026-12-02 21:09:35 | INFO     | __main__ | Rule 3 (lift 3.62): When the day is a weekday, the time is morning peak (6-9) and the weather is low visibility, congestion is Severe in 90% of those hours, 3.6 times more likely than across all hours.
+2026-12-02 21:09:35 | INFO     | __main__ | Rule 4 (lift 3.60): When the day is a weekend, the time is night (0-5) and the weather is low visibility, congestion is Low in 90% of those hours, 3.6 times more likely than across all hours.
+2026-12-02 21:09:35 | INFO     | __main__ | Rule 5 (lift 3.59): When the day is a weekend and the time is night (0-5), congestion is Low in 90% of those hours, 3.6 times more likely than across all hours.
+2026-12-02 21:09:36 | INFO     | __main__ | Logged unsupervised results to MLflow
+2026-12-02 21:09:36 | INFO     | __main__ | Task 2 unsupervised learning finished
