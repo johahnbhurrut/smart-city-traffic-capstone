@@ -1,0 +1,7 @@
+cluster,hours,median_hour,hour_range_10_90,avg_volume,share_weekend,share_rain_or_severe,name
+1,7837,15.0,13-18,5125.068,0.283,0.0,"Afternoon peak, fair weather"
+4,4469,12.0,7-17,4854.604,0.224,1.0,"Wet or severe weather, daytime"
+5,8359,9.0,6-12,4808.744,0.233,0.0,"Morning and midday, fair weather"
+3,6906,21.0,19-23,2549.683,0.301,0.0,"Evening, fair weather"
+0,4211,5.0,1-22,1482.623,0.308,1.0,"Wet or severe weather, night and off-peak"
+2,8793,3.0,0-5,866.109,0.348,0.0,"Night, fair weather"

@@ -9,6 +9,7 @@ models use exactly the same data and rules.
 import logging
 import os
 import sys
+import warnings
 from pathlib import Path
 
 import numpy as np
@@ -19,6 +20,8 @@ logger = logging.getLogger(__name__)
 SEED = 42
 os.environ.setdefault("MLFLOW_DISABLE_TELEMETRY", "true")   # no usage data sent from tracking
 os.environ.setdefault("MLFLOW_DISABLE_AGENT_HINT", "1")      # no assistant hints in the log
+warnings.filterwarnings("ignore", category=DeprecationWarning)   # library deprecation notices, not our code
+warnings.filterwarnings("ignore", category=FutureWarning)
 
 BASE_DIR = Path(__file__).resolve().parent
 FEATURES_FILE = BASE_DIR.parent / "part2_python" / "data" / "processed" / "traffic_features.csv"
