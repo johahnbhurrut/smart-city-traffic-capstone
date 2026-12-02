@@ -1,0 +1,22 @@
+dimension,group,hours,mae,mae_vs_overall,error_as_pct_of_traffic
+weather_group,Fair,4324,199.3,0.92,5.8
+weather_group,Low visibility,604,146.7,0.68,5.0
+weather_group,Rain,821,168.5,0.78,4.9
+weather_group,Severe,784,418.3,1.93,14.1
+time_of_day,Night (0-5),1624,87.5,0.4,10.4
+time_of_day,Morning peak (6-9),1087,252.5,1.16,5.6
+time_of_day,Midday (10-14),1365,228.3,1.05,4.9
+time_of_day,Afternoon peak (15-18),1092,309.1,1.43,6.0
+time_of_day,Evening (19-23),1365,257.1,1.19,10.1
+day_type,Holiday,167,372.8,1.72,15.2
+day_type,Weekday,4504,190.5,0.88,5.3
+day_type,Weekend,1862,266.6,1.23,10.0
+month,1,742,303.9,1.4,9.8
+month,2,672,243.2,1.12,7.5
+month,3,733,220.9,1.02,6.4
+month,4,720,301.0,1.39,9.1
+month,5,743,188.7,0.87,5.6
+month,6,719,158.7,0.73,4.6
+month,7,744,181.6,0.84,5.6
+month,8,740,168.3,0.78,4.9
+month,9,720,187.9,0.87,5.7

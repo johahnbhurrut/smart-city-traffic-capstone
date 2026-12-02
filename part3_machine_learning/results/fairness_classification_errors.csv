@@ -1,0 +1,8 @@
+dimension,group,hours,positive_rate,precision,recall,false_alarm_rate
+weather_group,Fair,4324,0.0,,,0.0
+weather_group,Low visibility,604,0.419,0.988,0.996,0.009
+weather_group,Rain,821,0.0,,,0.0
+weather_group,Severe,784,0.435,0.786,0.988,0.208
+day_type,Holiday,167,0.12,0.588,1.0,0.095
+day_type,Weekday,4504,0.106,0.933,0.994,0.008
+day_type,Weekend,1862,0.052,0.667,0.979,0.027

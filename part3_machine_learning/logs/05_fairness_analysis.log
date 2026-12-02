@@ -1,0 +1,21 @@
+2026-12-02 22:03:51 | INFO     | __main__ | Task 7 fairness analysis started
+2026-12-02 22:03:51 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 22:03:51 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 22:03:51 | INFO     | common | Chronological split: train 34042 hours (2012-10-02 to 2017-12-31), test 6533 hours (2018-01-01 to 2018-09-30)
+2026-12-02 22:03:56 | INFO     | __main__ | Regression MAE overall 216.9; highest relative error: weather_group = Severe (MAE 418.3, 1.93x overall)
+2026-12-02 22:03:56 | WARNING  | __main__ | Uneven error: weather_group 'Severe' has MAE 418.3, 1.93x overall (784 hours)
+2026-12-02 22:03:56 | WARNING  | __main__ | Uneven error: time_of_day 'Afternoon peak (15-18)' has MAE 309.1, 1.43x overall (1092 hours)
+2026-12-02 22:03:56 | WARNING  | __main__ | Uneven error: day_type 'Holiday' has MAE 372.8, 1.72x overall (167 hours)
+2026-12-02 22:03:56 | WARNING  | __main__ | Uneven error: month '1' has MAE 303.9, 1.40x overall (742 hours)
+2026-12-02 22:03:56 | WARNING  | __main__ | Uneven error: month '4' has MAE 301.0, 1.39x overall (720 hours)
+2026-12-02 22:03:56 | INFO     | __main__ | Classification by weather group: positive rate {'Fair': 0.0, 'Low visibility': 0.419, 'Rain': 0.0, 'Severe': 0.435}
+2026-12-02 22:03:56 | WARNING  | __main__ | Coverage 2012: 2103 hours (23.9% of the year), 2012-10-02 to 2012-12-31
+2026-12-02 22:03:56 | INFO     | __main__ | Coverage 2013: 7294 hours (83.3% of the year), 2013-01-01 to 2013-12-31
+2026-12-02 22:03:56 | WARNING  | __main__ | Coverage 2014: 4501 hours (51.4% of the year), 2014-01-01 to 2014-08-08
+2026-12-02 22:03:56 | WARNING  | __main__ | Coverage 2015: 3593 hours (41.0% of the year), 2015-06-11 to 2015-12-31
+2026-12-02 22:03:56 | INFO     | __main__ | Coverage 2016: 7838 hours (89.2% of the year), 2016-01-01 to 2016-12-31
+2026-12-02 22:03:56 | INFO     | __main__ | Coverage 2017: 8713 hours (99.5% of the year), 2017-01-01 to 2017-12-31
+2026-12-02 22:03:56 | INFO     | __main__ | Coverage 2018: 6533 hours (74.6% of the year), 2018-01-01 to 2018-09-30
+2026-12-02 22:03:57 | INFO     | __main__ | Saved fairness figure: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\figures\fairness_error_by_group.png
+2026-12-02 22:03:57 | INFO     | __main__ | Saved fairness tables to C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\results
+2026-12-02 22:03:57 | INFO     | __main__ | Task 7 fairness analysis finished
