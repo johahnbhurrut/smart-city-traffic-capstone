@@ -1,0 +1,4 @@
+model,mae,rmse,r2
+lstm,169.8185,249.9543,0.984
+previous_hour_baseline,588.4197,814.4268,0.8299
+surrogate_gradient_boosting,143.9394,221.5646,0.9874
