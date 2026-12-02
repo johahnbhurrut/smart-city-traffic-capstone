@@ -1,0 +1,16 @@
+2026-12-02 21:50:36 | INFO     | deployment.api | API loaded regression_gradient_boosting version 1 (alias 'champion')
+2026-12-02 21:50:36 | INFO     | httpx2 | HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-12-02 21:50:36 | INFO     | __main__ | Health check: {'status': 'ok', 'model': 'regression_gradient_boosting v1 (champion)'}
+2026-12-02 21:50:38 | INFO     | deployment.api | Prediction 2018-10-02T07:00:00 Clear -> 6415 vehicles (Severe)
+2026-12-02 21:50:38 | INFO     | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-02 21:50:38 | INFO     | deployment.api | Prediction 2018-10-02T16:00:00 Rain -> 6286 vehicles (Severe)
+2026-12-02 21:50:38 | INFO     | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-02 21:50:38 | INFO     | deployment.api | Prediction 2018-12-08T10:00:00 Snow -> 3440 vehicles (High)
+2026-12-02 21:50:38 | INFO     | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-02 21:50:38 | INFO     | deployment.api | Prediction 2018-10-03T03:00:00 Fog -> 343 vehicles (Low)
+2026-12-02 21:50:38 | INFO     | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-02 21:50:38 | INFO     | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 422 Unprocessable Content"
+2026-12-02 21:50:38 | INFO     | __main__ | Request 'Invalid weather (should be rejected)' rejected with status 422: Value error, unknown weather 'Hail'; options: Clear, Clouds, Drizzle, Fog, Haze, Mist, Rain, Smoke, Snow, Squall, Thunderstorm
+2026-12-02 21:50:38 | INFO     | __main__ | Saved 5 sample responses to C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\deployment\sample_responses.json (0 unexpected)
+2026-12-02 21:51:37 | INFO     | deployment.api | API loaded regression_gradient_boosting version 1 (alias 'champion')
+2026-12-02 21:52:19 | INFO     | deployment.api | Prediction 2018-10-01T08:00:00 Rain -> 5690 vehicles (Severe)

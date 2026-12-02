@@ -1,0 +1,18 @@
+2026-12-02 21:55:50 | INFO     | __main__ | Monitoring simulation started
+2026-12-02 21:55:54 | INFO     | __main__ | Monitoring regression_gradient_boosting version 1; baseline MAE from MLflow 216.9
+2026-12-02 21:55:54 | INFO     | common | Loaded Part 2 features: 40575 rows, 38 columns
+2026-12-02 21:55:54 | INFO     | common | Added proxy high_risk label: 3133 of 40575 hours positive (7.7%)
+2026-12-02 21:55:56 | WARNING  | __main__ | 2018-01: ALERT / Requires investigation (error drift: MAE 304 is 1.40x the baseline 217)
+2026-12-02 21:55:56 | INFO     | __main__ | 2018-02: PASS / Normal (MAE 243, traffic PSI 0.034)
+2026-12-02 21:55:56 | INFO     | __main__ | 2018-03: PASS / Normal (MAE 221, traffic PSI 0.024)
+2026-12-02 21:55:56 | WARNING  | __main__ | 2018-04: ALERT / Requires investigation (error drift: MAE 301 is 1.39x the baseline 217)
+2026-12-02 21:55:56 | INFO     | __main__ | 2018-05: PASS / Normal (MAE 189, traffic PSI 0.018)
+2026-12-02 21:55:56 | INFO     | __main__ | 2018-06: PASS / Normal (MAE 159, traffic PSI 0.009)
+2026-12-02 21:55:56 | INFO     | __main__ | 2018-07: PASS / Normal (MAE 182, traffic PSI 0.016)
+2026-12-02 21:55:56 | INFO     | __main__ | 2018-08: PASS / Normal (MAE 168, traffic PSI 0.031)
+2026-12-02 21:55:56 | INFO     | __main__ | 2018-09: PASS / Normal (MAE 188, traffic PSI 0.053)
+2026-12-02 21:55:56 | INFO     | __main__ | Running simulated sensor fault: September 2018 traffic readings x 1.25
+2026-12-02 21:55:56 | WARNING  | __main__ | 2018-09 (simulated fault): ALERT / Requires investigation (error drift: MAE 812 is 3.74x the baseline 217; demand drift: traffic PSI 0.30 > 0.25)
+2026-12-02 21:55:56 | WARNING  | __main__ | Overall system status: ALERT / Requires investigation (months in alert: 2018-01, 2018-04); simulated fault detected: True
+2026-12-02 21:55:57 | INFO     | __main__ | Saved monitoring dashboard: C:\Capstone\smart-city-traffic-capstone\part3_machine_learning\monitoring\monitoring_dashboard.png
+2026-12-02 21:55:57 | INFO     | __main__ | Monitoring simulation finished

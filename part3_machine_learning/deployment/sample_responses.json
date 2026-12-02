@@ -1,0 +1,96 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "regression_gradient_boosting v1 (champion)"
+  },
+  "predictions": [
+    {
+      "case": "Weekday morning peak, clear",
+      "request": {
+        "date_time": "2018-10-02T07:00:00",
+        "weather": "Clear",
+        "temp_c": 8
+      },
+      "status_code": 200,
+      "response": {
+        "date_time": "2018-10-02T07:00:00",
+        "predicted_traffic_volume": 6415,
+        "congestion_category": "Severe",
+        "model": "regression_gradient_boosting v1 (champion)"
+      }
+    },
+    {
+      "case": "Weekday afternoon peak, rain",
+      "request": {
+        "date_time": "2018-10-02T16:00:00",
+        "weather": "Rain",
+        "temp_c": 10,
+        "rain_1h": 1.5,
+        "clouds_all": 90
+      },
+      "status_code": 200,
+      "response": {
+        "date_time": "2018-10-02T16:00:00",
+        "predicted_traffic_volume": 6286,
+        "congestion_category": "Severe",
+        "model": "regression_gradient_boosting v1 (champion)"
+      }
+    },
+    {
+      "case": "Weekend mid-morning, snow",
+      "request": {
+        "date_time": "2018-12-08T10:00:00",
+        "weather": "Snow",
+        "temp_c": -6,
+        "snow_1h": 0.5,
+        "clouds_all": 90
+      },
+      "status_code": 200,
+      "response": {
+        "date_time": "2018-12-08T10:00:00",
+        "predicted_traffic_volume": 3440,
+        "congestion_category": "High",
+        "model": "regression_gradient_boosting v1 (champion)"
+      }
+    },
+    {
+      "case": "Night, fog",
+      "request": {
+        "date_time": "2018-10-03T03:00:00",
+        "weather": "Fog",
+        "temp_c": 5
+      },
+      "status_code": 200,
+      "response": {
+        "date_time": "2018-10-03T03:00:00",
+        "predicted_traffic_volume": 343,
+        "congestion_category": "Low",
+        "model": "regression_gradient_boosting v1 (champion)"
+      }
+    },
+    {
+      "case": "Invalid weather (should be rejected)",
+      "request": {
+        "date_time": "2018-10-02T07:00:00",
+        "weather": "Hail"
+      },
+      "status_code": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "value_error",
+            "loc": [
+              "body",
+              "weather"
+            ],
+            "msg": "Value error, unknown weather 'Hail'; options: Clear, Clouds, Drizzle, Fog, Haze, Mist, Rain, Smoke, Snow, Squall, Thunderstorm",
+            "input": "Hail",
+            "ctx": {
+              "error": {}
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

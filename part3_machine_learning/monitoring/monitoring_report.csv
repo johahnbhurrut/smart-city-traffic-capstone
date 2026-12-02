@@ -1,0 +1,11 @@
+period,hours,mae,mae_ratio,traffic_psi,temperature_psi,temperature_note,status,reason
+2018-01,742,303.9,1.4,0.023,0.142,,ALERT / Requires investigation,error drift: MAE 304 is 1.40x the baseline 217
+2018-02,672,243.2,1.12,0.034,1.539,WATCH,PASS / Normal,
+2018-03,733,220.9,1.02,0.024,0.615,WATCH,PASS / Normal,
+2018-04,720,301.0,1.39,0.039,1.219,WATCH,ALERT / Requires investigation,error drift: MAE 301 is 1.39x the baseline 217
+2018-05,743,188.7,0.87,0.018,0.675,WATCH,PASS / Normal,
+2018-06,719,158.7,0.73,0.009,0.195,,PASS / Normal,
+2018-07,744,181.6,0.84,0.016,0.037,,PASS / Normal,
+2018-08,740,168.3,0.78,0.031,0.403,WATCH,PASS / Normal,
+2018-09,720,187.9,0.87,0.053,0.091,,PASS / Normal,
+2018-09 (simulated fault),720,812.1,3.74,0.3,0.091,,ALERT / Requires investigation,error drift: MAE 812 is 3.74x the baseline 217; demand drift: traffic PSI 0.30 > 0.25
